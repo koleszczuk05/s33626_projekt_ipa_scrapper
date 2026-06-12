@@ -36,7 +36,7 @@ def get_price(text):
 
 @retry_if_fails(retries=3, delay=2)
 def fetch_beers():
-    """Generator zaciągający piwa strona po stronie"""
+    # Generator zaciągający piwa strona po stronie
     page_counter = 0
     while True:
         url = SHOP_URL if page_counter == 0 else f"{SHOP_URL}?counter={page_counter}"

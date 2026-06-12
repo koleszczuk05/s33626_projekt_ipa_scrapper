@@ -2,7 +2,7 @@ import time
 import json
 
 def retry_if_fails(retries=3, delay=2):
-    """Dekorator, bo lubi czasem wywalić błąd połączenia przy scrapowaniu"""
+    # Dekorator, bo lubi czasem wywalić błąd połączenia przy scrapowaniu
     def decorator(func):
         def wrapper(*args, **kwargs):
             for attempt in range(retries):

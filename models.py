@@ -1,5 +1,5 @@
 class UntappdBanException(Exception):
-    """Wywala się jak dostaniemy status 429 od Untappda"""
+    # wywala się jak dostaniemy status 429 od Untappda
     pass
 
 class Beer:
@@ -10,7 +10,7 @@ class Beer:
         self.match_info = ""
 
     def to_dict(self):
-        # przygotowanie pod zrzut do JSONa
+        # przygotowanie pod zrzut do JSONaz
         return {
             "name": self.name,
             "price": self.price,
